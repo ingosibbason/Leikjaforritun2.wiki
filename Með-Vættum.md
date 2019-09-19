@@ -1,1 +1,1 @@
-<iframe src="https://open.spotify.com/embed/album/24PPLSSMbDIkCWHaDGPFav" width="300" height="380" frameborder="0" allowtransparency="true" allow="encrypted-media"></iframe>
+https://open.spotify.com/album/24PPLSSMbDIkCWHaDGPFav?si=e8j2jjeqQIeX6BA92QKb6Q
