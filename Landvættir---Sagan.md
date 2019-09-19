@@ -1,0 +1,1 @@
+https://vefir.mms.is/leifur/landvaettir.html
