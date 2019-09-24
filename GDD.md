@@ -1,1 +1,1 @@
-https://docs.google.com/document/d/1J1_MOba0_KsfJ6WVzbPYDl0v0MsTeMkpPX_5AZcPy4s/edit?usp=sharing
+![](GDD/Game Design Document - Landvættir.pdf)
