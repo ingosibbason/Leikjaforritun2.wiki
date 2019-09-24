@@ -1,1 +1,1 @@
-![](GDD/Game Design Document - Landvættir.pdf)
+![GDD](GDD/Game Design Document - Landvættir.pdf)
