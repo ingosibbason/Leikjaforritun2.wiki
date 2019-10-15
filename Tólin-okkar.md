@@ -4,4 +4,6 @@ Við notum [Adobe Illustrator](https://www.adobe.com/products/illustrator.html) 
 
 Sprites sheet eru unninn með [Piskel](https://www.piskelapp.com)
 
+Tímastjórnun er gerð með [Clockify](https://clockify.me/)
+
 
