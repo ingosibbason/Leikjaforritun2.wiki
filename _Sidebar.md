@@ -2,6 +2,7 @@
 ## [Home](https://github.com/ingosibbason/Leikjaforritun2/wiki)
 ## [GDD](https://docs.google.com/document/d/1J1_MOba0_KsfJ6WVzbPYDl0v0MsTeMkpPX_5AZcPy4s/edit)
 ## [Tólin okkar](https://github.com/ingosibbason/Leikjaforritun2/wiki/T%C3%B3lin-okkar)
+## [Time report](https://clockify.me/bookmarks/5da885f05e326c429dc2f826)
 
 ## [Build 1 - video](https://www.youtube.com/watch?v=TW_jEzZHVVY&feature=youtu.be)
 
