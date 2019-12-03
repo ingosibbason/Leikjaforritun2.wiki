@@ -6,5 +6,8 @@
 
 ## [Build 1 - video](https://www.youtube.com/watch?v=TW_jEzZHVVY&feature=youtu.be)
 
+## [Build - Windows](https://github.com/ingosibbason/Leikjaforritun2/releases/tag/FinalBuild)
+## [Build - MacOS](https://github.com/ingosibbason/Leikjaforritun2/releases/tag/FinalBuildMac)
+
 ## [Landvættir - Sagan](https://vefir.mms.is/leifur/landvaettir.html)
 ## [Með Vættum](https://open.spotify.com/album/24PPLSSMbDIkCWHaDGPFav?si=e8j2jjeqQIeX6BA92QKb6Q)
