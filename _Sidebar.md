@@ -9,5 +9,7 @@
 ## [Build - Windows](https://github.com/ingosibbason/Leikjaforritun2/releases/tag/FinalBuild)
 ## [Build - MacOS](https://github.com/ingosibbason/Leikjaforritun2/releases/tag/FinalBuildMac)
 
+## [Staðan] (https://github.com/ingosibbason/Leikjaforritun2/wiki/Staðan)
+
 ## [Landvættir - Sagan](https://vefir.mms.is/leifur/landvaettir.html)
 ## [Með Vættum](https://open.spotify.com/album/24PPLSSMbDIkCWHaDGPFav?si=e8j2jjeqQIeX6BA92QKb6Q)
