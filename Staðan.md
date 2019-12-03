@@ -1,0 +1,1 @@
+Leikurinn er kominn á það stig að hægt er að hreyfa og berjast með karakterum og menu virkar. Eins og er vantar damage system og charge attack system ásamt "Game Over" skjá. Einnig vantar tónlist
