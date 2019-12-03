@@ -1,5 +1,6 @@
 # Efnisyfirlit
 ## [Home](https://github.com/ingosibbason/Leikjaforritun2/wiki)
+## [Vefsíða](https://ingosibbason.github.io/Leikjaforritun2/)
 ## [GDD](https://docs.google.com/document/d/1J1_MOba0_KsfJ6WVzbPYDl0v0MsTeMkpPX_5AZcPy4s/edit)
 ## [Tólin okkar](https://github.com/ingosibbason/Leikjaforritun2/wiki/T%C3%B3lin-okkar)
 ## [Time report](https://github.com/ingosibbason/Leikjaforritun2/wiki/Time-report)
